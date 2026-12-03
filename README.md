@@ -13,6 +13,10 @@
 
 ---
 
+## 📋 **Pendiente de subir ultimas modificaciones y diseño del dashboard para movil**
+
+---
+
 ## 📋 **Descripción del Proyecto**
 
 **Sysmicon** es una plataforma digital integral orientada al sector del diseño arquitectónico, planificación de obras civiles, remodelaciones residenciales y consultoría de construcción.
